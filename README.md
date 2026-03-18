@@ -1,11 +1,10 @@
-### Hi there I'm Tam👋
+### Hi there, I'm Tam👋
 
 ## Full-Stack Developer ☼ Mobile Developer ☾ Writer 
-
-- Full-stack Developer at Talckatoo
 - Full-stack Developer at Code The Dream
+- Full-stack Developer at Talckatoo
 - React Native Developer at Commonly
-- 📝 [Blog](https://tamp.blog/) 📇 [Get to know me](https://app.miminiverse.fun/) 📧 minhtamphamtol.com
+- 📝 [Blog](https://mtam.blog) 📇 [Get to know me](https://app.miminiverse.com/) 📧 minhtamphamtol.com
 
 
 ## [Talckatoo AI-Powered Real-Time Multilingual Chat App](https://talckatoo.me)
