@@ -6,7 +6,7 @@ I build clean, resilient systems that make public services accessible, break dow
 
 > *"The mission I commit to is always bigger than the mission itself."*
 
-📇 [Portfolio](https://app.miminiverse.com/](https://miminiverse-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/minh-tam-pham-8b6ba2200/) · 📝 [Tech Blog](https://minhtampham0703.wordpress.com/) · ✍️ [Medium](https://medium.com/@minhtamphamtol) · 📧 minhtamphamtol@gmail.com
+📇 [Portfolio](https://miminiverse-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/minh-tam-pham-8b6ba2200/) · 📝 [Tech Blog](https://minhtampham0703.wordpress.com/) · ✍️ [Medium](https://medium.com/@minhtamphamtol) · 📧 minhtamphamtol@gmail.com
 
 | 10,000+ | 78% | 30% | 175+ |
 |:---:|:---:|:---:|:---:|
